@@ -1,5 +1,15 @@
 {
- "assets": {},
+ "assets": {
+  "50-free-textures-3": "5909b891c4f5480a1d28763e2d39bd9d6dcd853e",
+  "50-free-textures-4-normalmaps": "267a42c0350e5af125e80d1be6d3b1c692f7f258",
+  "50-free-textures-5-with-normalmaps": "ffa1455842ef0bb098277207bd9827397f5ba70a",
+  "60-cc0-vegetation-textures": "0f16d144f2ceb96d84aa0e98b4024ee016605e25",
+  "64x-textures-an-overlays": "97d3168e67fb40ba7dd874bba14e9f2413ad663f",
+  "alien-floor": "40fbdacd3d2fb147d087437241d163ec5eac7216",
+  "arid-ground-textures": "13b8857be2225c064c60c4f29968b58d11edc816",
+  "avoid-the-germs-hunt-the-gems-1-doors-texture-sources": "65f2250a8b54e558b3d5a0551a51371f09d2254c",
+  "avoid-the-germs-hunt-the-gems-2-tree-bark-texture-sources": "5d7999821f8d31a116a18bc5197754fcc0f168d8"
+ },
  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
  "site": "https://opengameart.org",
  "source": "opengameart",
